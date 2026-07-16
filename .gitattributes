@@ -1,0 +1,5 @@
+# Create the file
+echo "* text=auto" > .gitattributes
+echo "*.ipynb text eol=lf" >> .gitattributes
+echo "*.md text eol=lf" >> .gitattributes
+echo "*.yml text eol=lf" >> .gitattributes
